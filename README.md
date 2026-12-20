@@ -21,3 +21,4 @@ M Sohail Abbas Kalyar — Sargodha, Punjab, Pakistan
 
 - Email: muhammad.sohail.abbas.kalyar@gmail.com
 - LinkedIn: https://www.linkedin.com/in/msohailabbaskalyar/
+- Medium: https://medium.com/@msohailabbaskalyar
